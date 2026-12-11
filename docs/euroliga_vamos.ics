@@ -6,7 +6,7 @@ X-WR-CALNAME:M+ Vamos - Euroliga 2026/2027
 X-WR-TIMEZONE:Europe/Madrid
 BEGIN:VEVENT
 UID:euroliga-E2026-105@euroleague.net
-DTSTAMP:20261210T213914Z
+DTSTAMP:20261211T224055Z
 DTSTART:20261112T193000Z
 DTEND:20261112T213000Z
 SUMMARY:Valencia Basket 102-87 FC Bayern Munich
@@ -21,7 +21,7 @@ URL:https://www.euroleaguebasketball.net/euroleague/game-center/2026-27/val
 END:VEVENT
 BEGIN:VEVENT
 UID:euroliga-E2026-116@euroleague.net
-DTSTAMP:20261210T213914Z
+DTSTAMP:20261211T224055Z
 DTSTART:20261117T193000Z
 DTEND:20261117T213000Z
 SUMMARY:FC Barcelona 86-89 Paris Basketball
@@ -36,7 +36,7 @@ URL:https://www.euroleaguebasketball.net/euroleague/game-center/2026-27/fc-
 END:VEVENT
 BEGIN:VEVENT
 UID:euroliga-E2026-125@euroleague.net
-DTSTAMP:20261210T213914Z
+DTSTAMP:20261211T224055Z
 DTSTART:20261119T200000Z
 DTEND:20261119T220000Z
 SUMMARY:Valencia Basket 92-87 Virtus Bologna
@@ -51,7 +51,7 @@ URL:https://www.euroleaguebasketball.net/euroleague/game-center/2026-27/val
 END:VEVENT
 BEGIN:VEVENT
 UID:euroliga-E2026-135@euroleague.net
-DTSTAMP:20261210T213914Z
+DTSTAMP:20261211T224055Z
 DTSTART:20261124T193000Z
 DTEND:20261124T213000Z
 SUMMARY:Valencia Basket 83-86 Panathinaikos AKTOR Athens
@@ -66,10 +66,10 @@ URL:https://www.euroleaguebasketball.net/euroleague/game-center/2026-27/val
 END:VEVENT
 BEGIN:VEVENT
 UID:euroliga-E2026-157@euroleague.net
-DTSTAMP:20261210T213914Z
+DTSTAMP:20261211T224055Z
 DTSTART:20261210T193000Z
 DTEND:20261210T213000Z
-SUMMARY:Valencia Basket - Crvena Zvezda Meridianbet Belgrade
+SUMMARY:Valencia Basket 104-117 Crvena Zvezda Meridianbet Belgrade
 DESCRIPTION:Euroliga 2026/2027 - Fase regular - Jornada 16\nTV: M+ Vamos\nh
  ttps://www.movistarplus.es/deportes/baloncesto/euroliga-de-baloncesto-26-2
  7/valencia-basket-estrella-roja/ficha?tipo=E&id=4356469\nhttps://www.eurol
@@ -81,7 +81,7 @@ URL:https://www.euroleaguebasketball.net/euroleague/game-center/2026-27/val
 END:VEVENT
 BEGIN:VEVENT
 UID:euroliga-E2026-162@euroleague.net
-DTSTAMP:20261210T213914Z
+DTSTAMP:20261211T224055Z
 DTSTART:20261215T193000Z
 DTEND:20261215T213000Z
 SUMMARY:Valencia Basket - Dubai Basketball
@@ -93,5 +93,20 @@ DESCRIPTION:Euroliga 2026/2027 - Fase regular - Jornada 17\nTV: M+ Vamos\nh
 LOCATION:ROIG ARENA
 URL:https://www.euroleaguebasketball.net/euroleague/game-center/2026-27/val
  encia-basket-dubai-basketball/E2026/162/
+END:VEVENT
+BEGIN:VEVENT
+UID:euroliga-E2026-174@euroleague.net
+DTSTAMP:20261211T224055Z
+DTSTART:20261217T194500Z
+DTEND:20261217T214500Z
+SUMMARY:Real Madrid - Valencia Basket
+DESCRIPTION:Euroliga 2026/2027 - Fase regular - Jornada 18\nTV: M+ Vamos\nh
+ ttps://www.movistarplus.es/deportes/baloncesto/euroliga-de-baloncesto-26-2
+ 7/real-madrid-valencia-basket/ficha?tipo=E&id=4356497\nhttps://www.eurolea
+ guebasketball.net/euroleague/game-center/2026-27/real-madrid-valencia-bask
+ et/E2026/174/
+LOCATION:MOVISTAR ARENA
+URL:https://www.euroleaguebasketball.net/euroleague/game-center/2026-27/rea
+ l-madrid-valencia-basket/E2026/174/
 END:VEVENT
 END:VCALENDAR

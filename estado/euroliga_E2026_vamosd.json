@@ -25,7 +25,7 @@
   },
   "157": {
     "canal": "vamosd",
-    "inicio": "2026-12-10T20:30:00+01:00",
+    "inicio": "2026-12-10T20:24:00+01:00",
     "titulo": "Euroliga de baloncesto (T26/27): Valencia Basket - Estrella Roja",
     "ficha": "https://www.movistarplus.es/deportes/baloncesto/euroliga-de-baloncesto-26-27/valencia-basket-estrella-roja/ficha?tipo=E&id=4356469"
   },
@@ -34,5 +34,11 @@
     "inicio": "2026-12-15T20:30:00+01:00",
     "titulo": "Euroliga de baloncesto (T26/27): Valencia Basket - Dubai",
     "ficha": "https://www.movistarplus.es/deportes/baloncesto/euroliga-de-baloncesto-26-27/valencia-basket-dubai/ficha?tipo=E&id=4356480"
+  },
+  "174": {
+    "canal": "vamosd",
+    "inicio": "2026-12-17T20:45:00+01:00",
+    "titulo": "Euroliga de baloncesto (T26/27): Real Madrid - Valencia Basket",
+    "ficha": "https://www.movistarplus.es/deportes/baloncesto/euroliga-de-baloncesto-26-27/real-madrid-valencia-basket/ficha?tipo=E&id=4356497"
   }
 }
